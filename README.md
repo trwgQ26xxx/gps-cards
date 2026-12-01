@@ -12,6 +12,8 @@ A GNSS receiver card based on the u-blox MAX-M8 module, featuring the following 
 - MCP2221A – USB-to-UART/I²C bridge.
 - TMP1075 – I²C temperature sensor.
 
+![mPCIe_MODULE](mPCIe/PHOTOS/MODULE.PNG)
+
 The PCB design uses the KiCad Mini PCIe Combo symbol and footprint, based on the KiCad library by David R. Bild:
 - Copyright © 2017 David R. Bild
 - Source: https://github.com/drbild/kicad-mini-pci-e
