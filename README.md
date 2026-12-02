@@ -1,6 +1,6 @@
 # gps-cards
 
-A collection of GPS/GNSS hardware projects.
+A collection of GPS/GNSS hardware projects for time synchronization (NTP) and navigation applications.
 
 Contact : trwgQ {remove spaces} 26 {remove spaces} xxx {remove spaces} {at} proton {dot} me
 
